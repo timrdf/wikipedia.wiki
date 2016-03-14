@@ -1,4 +1,4 @@
-A tie to http://data.nytimes.com/:
+[automatic/Siena_College.xml.ttl](https://github.com/timrdf/wikipedia/blob/master/data/automatic/Siena_College.xml.ttl) could tie to http://data.nytimes.com/:
 
 ```
 <http://data.nytimes.com/27380202229840606462>
